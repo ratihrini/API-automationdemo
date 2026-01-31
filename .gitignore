@@ -1,0 +1,22 @@
+# =============== KATALON ===============
+/.metadata/
+/.gradle/
+/bin/
+/target/
+/build/
+*.launch
+*.log
+.classpath
+.project
+
+# =============== HASIL TEST ===============
+/Reports/
+/Logs/
+/Screenshots/
+
+# =============== OS & IDE ===============
+.DS_Store
+Thumbs.db
+.idea/
+*.iml
+.vscode/
